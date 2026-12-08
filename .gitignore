@@ -1,0 +1,27 @@
+# Maxfiy kalitlar va lokal sozlamalar (GitHub'ga chiqmasligi shart!)
+.env
+.env.*
+!.env.example
+
+# Lokal SQLite baza va shaxsiy ma'lumotlar zaxirasi
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+postgres_data_backup.sql
+
+# Python kesh va virtual muhitlar
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# IDE va Pipenv (serverda requirements.txt ishlatiladi)
+.idea/
+.vscode/
+*.log
+Pipfile
+Pipfile.lock
