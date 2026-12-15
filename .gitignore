@@ -11,6 +11,12 @@
 *.sqlite3
 postgres_data_backup.sql
 
+# Lokal media va yordamchi rasmlar/videolar
+*.jpg
+*.jpeg
+*.png
+twork_video/
+
 # Python kesh va virtual muhitlar
 __pycache__/
 *.py[cod]
